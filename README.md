@@ -4,7 +4,7 @@
 ### Senior Full-Stack Engineer & AI Agent Specialist
 **JavaScript · TypeScript · React · React Native · Vue · Node.js**
 
-<!-- Botones en tamaño estándar normal de GitHub -->
+<!-- Botones en tamaño estándar -->
 <p align="center">
   <a href="https://www.linkedin.com/in/piyunior" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -34,6 +34,17 @@ const seniorDev: FullStackProfile = {
   }
 };
 ```
+
+---
+
+### 🧠 Cómo pienso (Framework ERPIYU)
+
+* **E** → **E**ntiende la raíz del problema y el negocio antes de codificar.
+* **R** → **R**educe la complejidad técnica con arquitectura limpia y mantenible.
+* **P** → **P**rioriza el rendimiento y la escalabilidad (cada milisegundo cuenta).
+* **I** → **I**ntegra Agentes de IA para acelerar el ciclo de desarrollo y pruebas.
+* **Y** → **Y** asegura impacto medible en producción, sin sobreingeniería.
+* **U** → **U**nifica sistemas, datos y experiencia de usuario en soluciones sólidas.
 
 ---
 
