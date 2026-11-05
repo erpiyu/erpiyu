@@ -48,15 +48,15 @@ const seniorDev: FullStackProfile = {
 
 ---
 
-### ⚡ Dominio Técnico & Barras de Progreso
+### ⚡ Dominio Técnico & Progreso
 
-| Especialidad | Nivel | Progreso |
+| Especialidad | Nivel | Dominio |
 | :--- | :---: | :--- |
-| **Frontend (React, Vue.js, TypeScript)** | *Lead / Senior* | ![React](https://progress-bar.dev/95/?scale=100&width=180&color=06b6d4&suffix=%25) |
-| **Mobile (React Native, Ionic)** | *Avanzado* | ![Mobile](https://progress-bar.dev/88/?scale=100&width=180&color=3b82f6&suffix=%25) |
-| **Backend & Microservicios (Node.js, Express)** | *Senior* | ![Backend](https://progress-bar.dev/92/?scale=100&width=180&color=8b5cf6&suffix=%25) |
-| **AI Integration (OpenAI API, Copilot, Prompt Eng)** | *Especialista* | ![AI](https://progress-bar.dev/90/?scale=100&width=180&color=10b981&suffix=%25) |
-| **Bases de Datos (PostgreSQL, Supabase, Mongo)** | *Avanzado* | ![Databases](https://progress-bar.dev/88/?scale=100&width=180&color=f59e0b&suffix=%25) |
+| **Frontend (React, Vue.js, TypeScript)** | *Lead / Senior* | `███████████████████░` **95%** |
+| **Backend & Microservicios (Node.js, Express)** | *Senior* | `██████████████████░░` **92%** |
+| **AI Integration (OpenAI API, Copilot, Codex)** | *Especialista* | `██████████████████░░` **90%** |
+| **Mobile (React Native, Ionic)** | *Avanzado* | `█████████████████░░░` **88%** |
+| **Bases de Datos (PostgreSQL, Supabase, Mongo)** | *Avanzado* | `█████████████████░░░` **88%** |
 
 ---
 
