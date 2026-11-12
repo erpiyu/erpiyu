@@ -1,107 +1,146 @@
 <div align="center">
 
-# `> Jesús Ramos_`
-### Senior Full-Stack Engineer & AI Agent Specialist
-**JavaScript · TypeScript · React · React Native · Vue · Node.js**
+  <!-- Dynamic Typing Header -->
+  <a href="https://github.com/erpiyu">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=750&lines=%3E+Jes%C3%BAs+Ramos_;Senior+Full-Stack+Engineer+%26+AI+Agent+Specialist;High-Performance+%C2%B7+Offline-First+%C2%B7+Microservices;8%2B+Years+Building+Scalable+Products" alt="Typing SVG" />
+  </a>
 
-<!-- Botones en tamaño estándar -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/piyunior" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:jesusramos.1992@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://wa.me/584241766506" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-</p>
+  <h3>⚡ Senior Full-Stack Engineer & AI Agent Specialist</h3>
+  <p><b>TypeScript · React · React Native · Vue.js · Node.js · Rust · Tauri</b></p>
+
+  <!-- Badges de Contacto y Estado -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/piyunior" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:jesusramos.1992@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://wa.me/584241766506" target="_blank">
+      <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    </a>
+    <img src="https://img.shields.io/badge/Caracas,_VE-GMT--4-1E293B?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
+  </p>
 
 </div>
+
+---
+
+### 👨‍💻 Perfil de Ingeniería
 
 ```typescript
 const seniorDev: FullStackProfile = {
   name: "Jesús Ramos",
-  exp: "8+ years in production",
+  role: "Senior Full-Stack Engineer & AI Agent Specialist",
+  experience: "8+ years in production",
   location: "Caracas, VE (GMT-4)",
-  core: ["High Performance", "Microservices", "AI-assisted Workflows"],
+  architecture: ["High Performance", "Offline-First Desktop & Mobile", "Microservices", "AI-Agent Workflows"],
   impact: {
-    maxScale: "1,000,000+ users (Registraduría Colombia)",
-    perfImprovement: "up to 98% frontend load speed",
-    dbOptimization: "90% reduction in query times"
+    maxScale: "1,000,000+ concurrent users (Registraduría Colombia)",
+    frontendPerf: "Up to 98% faster load times",
+    dbOptimization: "90% reduction in query latency",
+    localSearch: "< 50ms full-text search (SQLite WAL + FTS5)"
   }
 };
 ```
 
 ---
 
-### 🧠 Cómo pienso (Framework ERPIYU)
+### 🛠️ Ecosistema & Stack Tecnológico
 
-* **E** → **E**ntiende la raíz del problema y el negocio antes de codificar.
-* **R** → **R**educe la complejidad técnica con arquitectura limpia y mantenible.
-* **P** → **P**rioriza el rendimiento y la escalabilidad (cada milisegundo cuenta).
-* **I** → **I**ntegra Agentes de IA para acelerar el ciclo de desarrollo y pruebas.
-* **Y** → **Y** asegura impacto medible en producción, sin sobreingeniería.
-* **U** → **U**nifica sistemas, datos y experiencia de usuario en soluciones sólidas.
+<div align="center">
 
----
+| **Frontend & Mobile** | **Backend, Desktop & Datos** | **AI, DevOps & Herramientas** |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=ts,js,react,vue,tailwind,html,css&perline=4" alt="Frontend Icons" /> | <img src="https://skillicons.dev/icons?i=nodejs,express,rust,tauri,postgres,supabase,mongodb,sqlite&perline=4" alt="Backend Icons" /> | <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vscode,vite,pnpm&perline=4" alt="DevOps Icons" /> |
 
-### ⚡ Dominio Técnico & Progreso
+</div>
 
-| Especialidad | Nivel | Dominio |
-| :--- | :---: | :--- |
-| **Frontend (React, Vue.js, TypeScript)** | *Lead / Senior* | `███████████████████░` **95%** |
-| **Backend & Microservicios (Node.js, Express)** | *Senior* | `██████████████████░░` **92%** |
-| **AI Integration (OpenAI API, Copilot, Codex)** | *Especialista* | `██████████████████░░` **90%** |
-| **Mobile (React Native, Ionic)** | *Avanzado* | `█████████████████░░░` **88%** |
-| **Bases de Datos (PostgreSQL, Supabase, Mongo)** | *Avanzado* | `█████████████████░░░` **88%** |
-
----
-
-### 🛠️ Ecosistema & Tecnologías
-
-<div align="left">
-
-**Frontend & Mobile**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vue.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
-
-**Backend & Data**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-
-**AI & DevOps**  
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
+<div align="center">
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_/_Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ed25519_Crypto-10B981?style=flat-square&logo=letsencrypt&logoColor=white" />
 </div>
 
 ---
 
-### 🚀 Casos de Éxito Clave
+### ⚡ Dominio Técnico & Especialización
 
-* **RUNSAI (3DLink) · 2026**  
-  Modernización del sistema de productores con flujos asistidos por agentes de IA. App móvil en **React Native** para inspectores de campo con sincronización y persistencia offline.
-* **Registraduría de Colombia · (+1.000.000 usuarios)**  
-  Diseño de sistema web en **Vue.js** para visualización masiva de resultados electorales. Reportes que agilizaron en un **87% los procesos manuales**.
-* **Repos (E-Commerce Industrial)**  
-  Arquitectura con **React + Supabase** para gestión de inventarios masivos automotrices y flujo de caja en tiempo real con prototipado acelerado con IA.
-* **Viewmed (Salud & Telemedicina)**  
-  Microservicios en **Node.js** y frontend en **Vue.js**. Optimización del 90% en latencia de consultas a bases de datos y 98% de mejora de rendimiento en frontend.
+| Área de Especialidad | Nivel | Impacto & Enfoque | Dominio |
+| :--- | :---: | :--- | :--- |
+| 🎨 **Frontend Architecture** *(React, Vue, TS)* | `Lead / Senior` | SSR/SPA, optimización de bundle y renderizado | `███████████████████░` **95%** |
+| ⚙️ **Backend & Microservicios** *(Node.js, Rust)* | `Senior` | APIs de baja latencia, concurrencia y seguridad | `██████████████████░░` **92%** |
+| 🤖 **AI Engineering** *(Agents, LLMs, Workflows)* | `Especialista` | Automatización de desarrollo, RAG y agentes autónomos | `██████████████████░░` **90%** |
+| 📱 **Mobile & Desktop** *(React Native, Tauri v2)* | `Avanzado` | Apps Offline-First, sincronización y bajo consumo RAM | `██████████████████░░` **90%** |
+| 🗄️ **Data & Persistencia** *(Postgres, SQLite, Mongo)* | `Avanzado` | Tuning de queries, indexación FTS5 y modelado | `█████████████████░░░` **88%** |
+
+---
+
+### 🚀 Proyectos & Casos de Éxito en Producción
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🦊 Zorro Pit · Desktop POS & Inventory (2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Tauri_v2-24C8DB?style=flat-square&logo=tauri&logoColor=black" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      </p>
+      <p>Sistema de escritorio <b>Offline-First</b> ultrarrápido (< 10 MB) para tiendas de repuestos automotrices. Búsquedas en mostrador en <code>< 50ms</code> con SQLite FTS5, caja bimoneda y licenciamiento criptográfico <b>Ed25519</b> con Hardware Binding.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌾 RUNSAI (3DLink) · AgTech & Mobile (2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI_Workflows-412991?style=flat-square&logo=openai&logoColor=white" />
+      </p>
+      <p>Modernización integral del ecosistema de productores con flujos asistidos por agentes de IA. Aplicación móvil en <b>React Native</b> para inspectores de campo con persistencia local y sincronización offline en zonas sin cobertura.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗳️ Registraduría de Colombia · (+1M Usuarios)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/High_Concurrency-FF6B6B?style=flat-square" />
+        <img src="https://img.shields.io/badge/Data_Viz-3B82F6?style=flat-square" />
+      </p>
+      <p>Arquitectura y desarrollo de plataforma web en <b>Vue.js</b> para visualización masiva de resultados electorales a escala nacional. Automatización de reportes críticos que redujo en un <b>87% los procesos manuales</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏥 Viewmed & Repos · HealthTech / E-Commerce</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <p>Microservicios en <b>Node.js</b> e inventario industrial en tiempo real con <b>React + Supabase</b>. Reducción del <b>90% en tiempos de respuesta de base de datos</b> y mejora del <b>98% en velocidad de carga</b> en el frontend.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧠 Filosofía de Ingeniería — Framework `ERPIYU`
+
+> - 🎯 **E**ntiende la raíz del problema y el modelo de negocio antes de escribir la primera línea de código.
+> - 🧩 **R**educe la complejidad accidental mediante arquitectura limpia, modular y fácil de mantener.
+> - ⚡ **P**rioriza el rendimiento y la resiliencia (*cada milisegundo y cada megabyte de RAM cuentan*).
+> - 🤖 **I**ntegra Agentes de IA en el flujo de ingeniería para multiplicar la velocidad de entrega y cobertura de pruebas.
+> - 📈 **Y** asegura impacto medible en producción, evitando la sobreingeniería.
+> - 🔗 **U**nifica sistemas distribuidos, bases de datos y experiencia de usuario en productos sólidos.
 
 ---
 
 <div align="center">
-  <sub>Construido con precisión técnica · Jesús Ramos © 2026</sub>
+  <img src="https://komarev.com/ghpvc/?username=erpiyu&label=Visitas+al+Perfil&color=0A66C2&style=flat-square" alt="Profile Views" />
+  <br /><br />
+  <sub>Construido con precisión técnica · <b>Jesús Ramos (@erpiyu)</b> © 2026</sub>
 </div>
