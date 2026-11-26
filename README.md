@@ -10,6 +10,9 @@
 
   <!-- Badges de Contacto y Estado -->
   <p align="center">
+    <a href="https://erpiyu.github.io" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio" />
+    </a>
     <a href="https://www.linkedin.com/in/piyunior" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -59,11 +62,16 @@ const seniorDev: FullStackProfile = {
 <div align="center">
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_/_Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" />
   <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ed25519_Crypto-10B981?style=flat-square&logo=letsencrypt&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ed25519_%26_AES--GCM-10B981?style=flat-square&logo=letsencrypt&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" />
 </div>
 
 ---
@@ -124,7 +132,36 @@ const seniorDev: FullStackProfile = {
       <p>Microservicios en <b>Node.js</b> e inventario industrial en tiempo real con <b>React + Supabase</b>. Reducción del <b>90% en tiempos de respuesta de base de datos</b> y mejora del <b>98% en velocidad de carga</b> en el frontend.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧪 Sweet Lab · Clinical LIMS Desktop (2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Tauri_v2-24C8DB?style=flat-square&logo=tauri&logoColor=black" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/AES--256--GCM-10B981?style=flat-square" />
+      </p>
+      <p>Sistema de Información de Laboratorio Clínico <b>Offline-First</b> con base de datos local en <b>SQLite</b>, cifrado <b>AES-GCM</b> y credenciales en <b>Keyring nativo</b>, generación automatizada de reportes clínicos en PDF y sincronización vía <b>Google Apps Script</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🩺 Red de Cuidados · HealthTech Mobile (2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black" />
+        <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+      </p>
+      <p>Aplicación móvil multiplataforma en <b>Expo + React Native</b> con navegación por <b>Expo Router</b>, gestión de estado con <b>Zustand</b> y sincronización reactiva con <b>Supabase</b>, desarrollada mediante flujos asistidos por <b>Agentes de IA</b>.</p>
+    </td>
+  </tr>
 </table>
+
+### 🔄 Actividad Reciente & Nuevas Líneas de Trabajo
+
+- 🧪 **Sweet Lab Desktop** — Releases activos del sistema LIMS de escritorio en Rust/Tauri v2 con reportes clínicos automatizados y seguridad criptográfica local.
+- 🦊 **Zorro Pit Web & Desktop** — Evolución continua del ecosistema POS y lanzamiento de su sitio oficial en [`zorropit.github.io`](https://zorropit.github.io).
+- 🩺 **HealthTech Mobile & Backend** — Nueva arquitectura móvil en Expo SDK 58 + React 19 + TypeScript + Supabase con flujos multi-agente (`AGENTS.md` / Skills).
+- 🌐 **Portfolio & Experimentación IA** — Actualización de [`erpiyu.github.io`](https://erpiyu.github.io) e integraciones con **Google Gemini API** (`@google/genai`) en herramientas de gestión como **ObraBook**.
 
 ---
 
