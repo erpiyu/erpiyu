@@ -92,6 +92,19 @@ const seniorDev: FullStackProfile = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🏫 Araclara (Aula Clara) · EdTech Offline-First & LAN Server (v0.1.0 · 2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/Axum-1E293B?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/HTMX_%2B_Askama-3366CC?style=flat-square&logo=htmx&logoColor=white" />
+        <img src="https://img.shields.io/badge/PWA_%26_TLS_LAN-10B981?style=flat-square&logo=letsencrypt&logoColor=white" />
+      </p>
+      <p>Sistema administrativo escolar <b>100% offline-first</b> para escuelas y liceos en Venezuela, empaquetado en un único binario ejecutable sin dependencias externas (<code>rust-embed</code>). Incluye asistente de configuración inicial, catálogo oficial de materias del <b>MPPE</b>, caja bimoneda con tasa <b>BCV</b>, 7 documentos PDF nativos (<code>genpdf</code>), operación multi-oficina en red local con <b>HTTPS/CA local</b> (<code>rcgen</code> + <code>rustls</code>), <b>PWA instalable</b> y respaldos cifrados con <b>ChaCha20-Poly1305</b>.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🦊 Zorro Pit · Desktop POS & Inventory (2026)</h4>
       <p>
@@ -158,6 +171,7 @@ const seniorDev: FullStackProfile = {
 
 ### 🔄 Actividad Reciente & Nuevas Líneas de Trabajo
 
+- 🏫 **Araclara (Aula Clara) v0.1.0** — Lanzamiento inicial (Windows/Linux) del sistema administrativo escolar offline-first en **Rust + Axum + SQLite WAL + Askama/HTMX**, con **PWA**, servidor LAN **HTTPS + CA local**, asistente de configuración inicial (`/setup`) y catálogo oficial MPPE.
 - 🧪 **Sweet Lab Desktop** — Releases activos del sistema LIMS de escritorio en Rust/Tauri v2 con reportes clínicos automatizados y seguridad criptográfica local.
 - 🦊 **Zorro Pit Web & Desktop** — Evolución continua del ecosistema POS y lanzamiento de su sitio oficial en [`zorropit.github.io`](https://zorropit.github.io).
 - 🩺 **HealthTech Mobile & Backend** — Nueva arquitectura móvil en Expo SDK 58 + React 19 + TypeScript + Supabase con flujos multi-agente (`AGENTS.md` / Skills).
